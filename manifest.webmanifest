@@ -1,0 +1,17 @@
+{
+  "name": "Série a Série",
+  "short_name": "Série a Série",
+  "description": "Plano de treino, cargas, aulas, corrida e medidas.",
+  "lang": "pt-BR",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5F5FA",
+  "theme_color": "#29306E",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
